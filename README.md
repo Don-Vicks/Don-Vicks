@@ -1,18 +1,22 @@
 ### Hey, I'm Victor 👋
 
-Software & blockchain engineer from Nigeria 🇳🇬. I build on-chain infrastructure, payments and AI tooling on **Solana**.
+Software engineer from Nigeria 🇳🇬. I build private AI, payments and on-chain infrastructure, and I ship fast.
 Coding since I was 10. Previously worked with **Stellar**, **Superteam** and **Superhosts**.
 
-### Building
+### Shipped
 
 | Project | What it does |
 |---|---|
-| [**Vortex**](https://github.com/Don-Vicks/vortex) | Transaction execution & reliability stack for Solana, with an AI agent |
+| [**Aftercall**](https://github.com/Don-Vicks/aftercall) | Private meeting notes that do the follow-ups: E2EE to attested AI in TEEs, proofs on NEAR, capped USDC payments · [site](https://getaftercall.vercel.app) |
+| [**Keeper**](https://github.com/Don-Vicks/promo-cover) | Prediction-market cover for match-day promos, on Jupiter's prediction markets (Solana) |
 | [**Sentinel**](https://github.com/Don-Vicks/sentinel) | Real-time incident detection and alerts for Solana programs |
+| [**ShowUp**](https://github.com/Don-Vicks/showup) | RSVPs backed by a deposit you get back at the door (NEAR) · [live](https://showup-lake.vercel.app) |
 | [**Backed**](https://github.com/Don-Vicks/backed) | Tokenized pre-orders on Meteora bonding curves · [live](https://backed.up.railway.app) |
-| [**Touchline**](https://github.com/Don-Vicks/touchline) | Live football with built-in prediction markets · [live](https://touchline.up.railway.app) |
-| [**FlexPay**](https://github.com/Don-Vicks/flexpay) | Pay in any Solana token, settle in USDC via Jupiter |
 | [**Lens**](https://github.com/Don-Vicks/lens) | Facial-recognition attendance API for schools |
+
+### Interested in
+
+Privacy-preserving AI, payments that work for non-crypto users, and security and defence tech in Africa.
 
 ### Stack
 
